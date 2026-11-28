@@ -1,31 +1,62 @@
-/vendor/
-node_modules/
-npm-debug.log
-yarn-error.log
-
-# Laravel 4 specific
-bootstrap/compiled.php
-app/storage/
-
-# Laravel 5 & Lumen specific
-public/storage
-public/hot
-
-# Laravel 5 & Lumen specific with changed public path
-public_html/storage
-public_html/hot
-
-storage/*.key
+# Local environment files and secrets. Keep example templates trackable.
 .env
-Homestead.yaml
-Homestead.json
-/.vagrant
-.phpunit.result.cache
-/.phpunit.cache
+.env.*
+!.env.example
+**/.env
+**/.env.*
+!**/.env.example
 
-/public/build
-/storage/pail
-.env.backup
-.env.production
-.phpactor.json
-auth.json
+# Dependencies
+**/vendor/
+**/node_modules/
+
+# Logs, runtime files, and generated Laravel caches
+*.log
+/backend/bootstrap/cache/*.php
+/backend/storage/logs/*
+!/backend/storage/logs/.gitignore
+/backend/storage/framework/cache/data/*
+!/backend/storage/framework/cache/data/.gitignore
+/backend/storage/framework/cache/locks/*
+!/backend/storage/framework/cache/locks/.gitignore
+/backend/storage/framework/sessions/*
+!/backend/storage/framework/sessions/.gitignore
+/backend/storage/framework/testing/*
+!/backend/storage/framework/testing/.gitignore
+/backend/storage/framework/views/*
+!/backend/storage/framework/views/.gitignore
+/backend/storage/app/private/*
+!/backend/storage/app/private/.gitignore
+/backend/storage/app/public/*
+!/backend/storage/app/public/.gitignore
+/backend/public/storage
+
+# Build output and local development files
+/backend/public/build/
+/backend/public/hot
+/backend/public/fonts-manifest.dev.json
+/frontend/dist/
+/frontend/.nuxt/
+/frontend/.output/
+**/.vite/
+**/.phpunit.cache/
+**/.phpunit.result.cache
+**/auth.json
+**/Homestead.yaml
+**/Homestead.json
+**/database.sqlite
+
+# IDE, operating system, and temporary files
+.idea/
+.vscode/
+.cursor/
+.codex/
+*.swp
+*.swo
+.DS_Store
+Thumbs.db
+desktop.ini
+
+# Private keys and certificates
+**/*.key
+**/*.pem
