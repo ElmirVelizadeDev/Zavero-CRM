@@ -1,0 +1,27 @@
+.website-home-page {
+  display: flex;
+  align-items: center;
+  width: 100%;
+  max-width: 80rem;
+  min-height: 55vh;
+  margin-inline: auto;
+  padding: 4rem 1rem;
+}
+
+.website-home-page .website-home-page__panel {
+  width: 100%;
+  max-width: 42rem;
+}
+
+@media (min-width: 40rem) {
+  .website-home-page {
+    padding: 5rem 1.5rem;
+  }
+
+}
+
+@media (min-width: 64rem) {
+  .website-home-page {
+    padding-inline: 2rem;
+  }
+}

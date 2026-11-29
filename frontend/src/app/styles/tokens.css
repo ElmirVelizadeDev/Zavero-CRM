@@ -1,0 +1,76 @@
+@theme {
+  /* Approved Zavero Blue Violet palette. */
+  --color-zavero-primary: #7161c9;
+  --color-zavero-primary-hover: #5949a7;
+  --color-zavero-secondary: #9185d9;
+  --color-zavero-accent: #c5c0eb;
+  --color-zavero-background: #f5f4fa;
+  --color-zavero-surface: #ffffff;
+  --color-zavero-text: #25243a;
+  --color-zavero-muted: #625f75;
+  --color-zavero-border: #e8e5f2;
+  --color-zavero-disabled-background: #eeedf3;
+  --color-zavero-disabled-foreground: #777487;
+
+  /* Semantic status colors use dark foregrounds on soft surfaces. */
+  --color-zavero-success: #166534;
+  --color-zavero-success-soft: #dcfce7;
+  --color-zavero-warning: #854d0e;
+  --color-zavero-warning-soft: #fef3c7;
+  --color-zavero-danger: #b91c1c;
+  --color-zavero-danger-soft: #fee2e2;
+  --color-zavero-info: #1d4ed8;
+  --color-zavero-info-soft: #dbeafe;
+  --color-zavero-focus: #5949a7;
+
+  /* Tailwind spacing remains the shared 4px-based spacing scale. */
+  --spacing: 0.25rem;
+
+  --font-sans: Inter, ui-sans-serif, system-ui, -apple-system, BlinkMacSystemFont, "Segoe UI", sans-serif;
+  --font-mono: ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas, monospace;
+
+  --text-page-title: 1.875rem;
+  --text-page-title--line-height: 1.2;
+  --text-page-description: 1rem;
+  --text-page-description--line-height: 1.75;
+  --text-eyebrow: 0.75rem;
+  --text-eyebrow--line-height: 1rem;
+  --font-weight-medium: 500;
+  --font-weight-semibold: 600;
+  --font-weight-bold: 700;
+  --leading-body: 1.6;
+  --leading-heading: 1.2;
+
+  --container-page: 80rem;
+  --container-reading: 64rem;
+  --container-form: 48rem;
+  --container-auth: 32rem;
+  --container-compact: 40rem;
+
+  --radius-control: 0.625rem;
+  --radius-panel: 0.75rem;
+  --radius-card: 1rem;
+  --radius-pill: 9999px;
+
+  --shadow-card: 0 1px 3px 0 rgb(37 36 58 / 0.08), 0 1px 2px -1px rgb(37 36 58 / 0.06);
+  --shadow-overlay: 0 12px 32px rgb(37 36 58 / 0.14);
+  --shadow-popover: 0 8px 24px rgb(37 36 58 / 0.12);
+
+  --breakpoint-xs: 30rem;
+  --breakpoint-3xl: 120rem;
+}
+
+:root {
+  --zavero-sidebar-width: 16rem;
+  --zavero-sidebar-width-collapsed: 5rem;
+  --zavero-sidebar-width-mobile: 18rem;
+  --zavero-header-height: 4rem;
+
+  --zavero-z-header: 30;
+  --zavero-z-backdrop: 40;
+  --zavero-z-drawer: 50;
+
+  --zavero-duration-fast: 150ms;
+  --zavero-duration-normal: 200ms;
+  --zavero-duration-slow: 300ms;
+}

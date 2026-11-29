@@ -1,25 +1,22 @@
 import { createRouter, createWebHistory } from 'vue-router'
-
-declare module 'vue-router' {
-  interface RouteMeta {
-    layout?: 'auth' | 'dashboard'
-  }
-}
+import { authRoutes } from '@/app/router/routes/auth.routes'
+import { companyRoutes } from '@/app/router/routes/company.routes'
+import { onboardingRoutes } from '@/app/router/routes/onboarding.routes'
+import { platformRoutes } from '@/app/router/routes/platform.routes'
+import { publicRoutes } from '@/app/router/routes/public.routes'
+import { systemRoutes } from '@/app/router/routes/system.routes'
 
 const router = createRouter({
   history: createWebHistory(import.meta.env.BASE_URL),
   routes: [
-    {
-      path: '/',
-      name: 'home',
-      component: () => import('@/features/home/pages/HomePage.vue'),
-    },
-    {
-      path: '/:pathMatch(.*)*',
-      name: 'not-found',
-      component: () => import('@/app/pages/NotFoundPage.vue'),
-    },
+    ...publicRoutes,
+    ...authRoutes,
+    ...onboardingRoutes,
+    ...companyRoutes,
+    ...platformRoutes,
+    ...systemRoutes,
   ],
+  scrollBehavior: () => ({ top: 0 }),
 })
 
 export default router

@@ -1,0 +1,33 @@
+.system-not-found-page {
+  display: flex;
+  min-height: 100vh;
+  align-items: center;
+  justify-content: center;
+  padding: 4rem 1.5rem;
+}
+
+.system-not-found-page .system-not-found-page__content {
+  width: 100%;
+  max-width: 32rem;
+  text-align: center;
+}
+
+.system-not-found-page .system-not-found-page__action {
+  display: inline-flex;
+  min-height: 2.75rem;
+  align-items: center;
+  justify-content: center;
+  margin-top: 1.75rem;
+  padding: 0.625rem 1.25rem;
+  border-radius: var(--radius-control);
+  background: var(--color-zavero-primary);
+  color: var(--color-zavero-surface);
+  font-size: 0.875rem;
+  font-weight: 600;
+  text-decoration: none;
+  transition: background-color var(--zavero-duration-fast) ease;
+}
+
+.system-not-found-page .system-not-found-page__action:hover {
+  background: var(--color-zavero-primary-hover);
+}

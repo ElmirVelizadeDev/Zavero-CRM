@@ -1,0 +1,13 @@
+:root {
+  --zavero-action: var(--color-zavero-primary);
+  --zavero-action-hover: var(--color-zavero-primary-hover);
+  --zavero-action-foreground: var(--color-zavero-surface);
+  --zavero-focus: var(--color-zavero-focus);
+  --zavero-disabled-background: var(--color-zavero-disabled-background);
+  --zavero-disabled-foreground: var(--color-zavero-disabled-foreground);
+  --zavero-input-background: var(--color-zavero-surface);
+  --zavero-card-background: var(--color-zavero-surface);
+  --zavero-table-background: var(--color-zavero-surface);
+  --zavero-dropdown-background: var(--color-zavero-surface);
+  --zavero-modal-background: var(--color-zavero-surface);
+}
